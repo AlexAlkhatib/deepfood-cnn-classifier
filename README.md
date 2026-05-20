@@ -191,15 +191,15 @@ compare_historys(...)
 
 ## 🧠 **Compétences démontrées**
 
-✔ Vision par ordinateur avancée
-✔ CNN avec TensorFlow/Keras
-✔ Transfert d’apprentissage EfficientNet
-✔ Optimisation GPU + précision mixte
-✔ Manipulation TFDS & pipelines haute performance
-✔ Prétraitement d’images deep learning
-✔ Callbacks professionnels (TensorBoard, checkpointing)
-✔ Classification multi-classes (101 catégories)
-✔ Programmation orientée performance (prefetch, AUTOTUNE)
+- ✔ Vision par ordinateur avancée
+- ✔ CNN avec TensorFlow/Keras
+- ✔ Transfert d’apprentissage EfficientNet
+- ✔ Optimisation GPU + précision mixte
+- ✔ Manipulation TFDS & pipelines haute performance
+- ✔ Prétraitement d’images deep learning
+- ✔ Callbacks professionnels (TensorBoard, checkpointing)
+- ✔ Classification multi-classes (101 catégories)
+- ✔ Programmation orientée performance (prefetch, AUTOTUNE)
 
 
 ## 🚀 **Pistes d’amélioration**
