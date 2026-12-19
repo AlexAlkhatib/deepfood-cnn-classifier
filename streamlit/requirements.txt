@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+tensorflow-datasets
+numpy
+pandas
+matplotlib
+pillow
